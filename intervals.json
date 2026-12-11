@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:18:49.378426",
+  "generated_at": "2026-12-11T02:18:55.142044",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -1900,469 +1900,6 @@
       }
     },
     {
-      "activity_id": "i215139579",
-      "date": "2026-11-26",
-      "start_datetime": "2026-11-26T16:49:43",
-      "type": "VirtualRide",
-      "name": "Zwift - Yumezi Grit in Makuri Islands",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1396,
-          "moving_secs": 1396,
-          "start_secs": 0,
-          "end_secs": 1396,
-          "avg_power": 82,
-          "max_power": 238,
-          "avg_hr": 121,
-          "max_hr": 148,
-          "min_hr": 108,
-          "avg_cadence": 71.83066,
-          "zone": 1,
-          "w_bal_start": 13600,
-          "w_bal_end": 12993,
-          "training_load": 12.508093
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
-        "thirds": [
-          [
-            0,
-            465,
-            77.9,
-            36.2,
-            121.7,
-            87.2,
-            100.0,
-            100.0,
-            100.0,
-            0.0
-          ],
-          [
-            465,
-            930,
-            86.0,
-            40.0,
-            120.8,
-            70.9,
-            100.0,
-            100.0,
-            100.0,
-            1.08
-          ],
-          [
-            930,
-            1395,
-            85.4,
-            37.5,
-            122.9,
-            56.7,
-            94.41,
-            94.41,
-            94.41,
-            12.98
-          ]
-        ],
-        "cache": {
-          "activity_key": "75c215344853886313be09ef9f86f4402ef02dc3c0a3b10500020c1f79d99b3f",
-          "event_key": null,
-          "plan_key": null,
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-10T03:12:26.808319+00:00",
-          "next_refresh_at": "2026-12-11T03:12:26.808319+00:00"
-        }
-      }
-    },
-    {
-      "activity_id": "i215133635",
-      "date": "2026-11-26",
-      "start_datetime": "2026-11-26T15:46:44",
-      "type": "VirtualRide",
-      "name": "Zwift - Double Parked in New York",
-      "interval_summary": [
-        "1x 52s 184w",
-        "1x 2m57s 132w",
-        "3x 13s 281w",
-        "1x 17s 257w",
-        "1x 98s 158w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 565,
-          "moving_secs": 565,
-          "start_secs": 0,
-          "end_secs": 565,
-          "avg_power": 107,
-          "max_power": 273,
-          "avg_hr": 117,
-          "max_hr": 135,
-          "min_hr": 92,
-          "avg_cadence": 78.77168,
-          "zone": 2,
-          "w_bal_start": 13600,
-          "w_bal_end": 12741,
-          "training_load": 7.1819735
-        },
-        {
-          "type": "WORK",
-          "label": "52s@184w92rpm",
-          "duration_secs": 52,
-          "moving_secs": 52,
-          "start_secs": 565,
-          "end_secs": 617,
-          "avg_power": 184,
-          "max_power": 229,
-          "avg_hr": 141,
-          "max_hr": 148,
-          "min_hr": 135,
-          "avg_cadence": 92.32692,
-          "zone": 5,
-          "w_bal_start": 12739,
-          "w_bal_end": 11894,
-          "training_load": 1.583591
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 176,
-          "moving_secs": 176,
-          "start_secs": 617,
-          "end_secs": 793,
-          "avg_power": 111,
-          "max_power": 179,
-          "avg_hr": 139,
-          "max_hr": 150,
-          "min_hr": 131,
-          "avg_cadence": 92.380684,
-          "zone": 2,
-          "w_bal_start": 11895,
-          "w_bal_end": 12786,
-          "training_load": 2.7284737
-        },
-        {
-          "type": "WORK",
-          "label": "177s@132w97rpm",
-          "duration_secs": 177,
-          "moving_secs": 177,
-          "start_secs": 793,
-          "end_secs": 970,
-          "avg_power": 132,
-          "max_power": 169,
-          "avg_hr": 136,
-          "max_hr": 142,
-          "min_hr": 129,
-          "avg_cadence": 97.231636,
-          "zone": 3,
-          "w_bal_start": 12789,
-          "w_bal_end": 13102,
-          "training_load": 2.8310814
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 702,
-          "moving_secs": 702,
-          "start_secs": 970,
-          "end_secs": 1672,
-          "avg_power": 127,
-          "max_power": 383,
-          "avg_hr": 141,
-          "max_hr": 152,
-          "min_hr": 124,
-          "avg_cadence": 96.73789,
-          "zone": 2,
-          "w_bal_start": 13096,
-          "w_bal_end": 12200,
-          "training_load": 12.11564
-        },
-        {
-          "type": "WORK",
-          "label": "13s@281w98rpm",
-          "duration_secs": 12,
-          "moving_secs": 12,
-          "start_secs": 1672,
-          "end_secs": 1684,
-          "avg_power": 291,
-          "max_power": 327,
-          "avg_hr": 150,
-          "max_hr": 151,
-          "min_hr": 150,
-          "avg_cadence": 102.25,
-          "zone": 7,
-          "w_bal_start": 12065,
-          "w_bal_end": 10740,
-          "training_load": 0.3695617
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 258,
-          "moving_secs": 258,
-          "start_secs": 1684,
-          "end_secs": 1942,
-          "avg_power": 124,
-          "max_power": 335,
-          "avg_hr": 146,
-          "max_hr": 158,
-          "min_hr": 139,
-          "avg_cadence": 95.82946,
-          "zone": 2,
-          "w_bal_start": 10700,
-          "w_bal_end": 12224,
-          "training_load": 4.5194635
-        },
-        {
-          "type": "WORK",
-          "label": "17s@257w112rpm",
-          "duration_secs": 17,
-          "moving_secs": 17,
-          "start_secs": 1942,
-          "end_secs": 1959,
-          "avg_power": 257,
-          "max_power": 326,
-          "avg_hr": 143,
-          "max_hr": 152,
-          "min_hr": 139,
-          "avg_cadence": 112.35294,
-          "zone": 7,
-          "w_bal_start": 12082,
-          "w_bal_end": 10731,
-          "training_load": 0.53531045
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 66,
-          "moving_secs": 66,
-          "start_secs": 1959,
-          "end_secs": 2025,
-          "avg_power": 112,
-          "max_power": 254,
-          "avg_hr": 156,
-          "max_hr": 158,
-          "min_hr": 152,
-          "avg_cadence": 95.742424,
-          "zone": 2,
-          "w_bal_start": 10647,
-          "w_bal_end": 11368,
-          "training_load": 1.5240773
-        },
-        {
-          "type": "WORK",
-          "label": "13s@281w98rpm",
-          "duration_secs": 12,
-          "moving_secs": 12,
-          "start_secs": 2025,
-          "end_secs": 2037,
-          "avg_power": 261,
-          "max_power": 320,
-          "avg_hr": 151,
-          "max_hr": 152,
-          "min_hr": 151,
-          "avg_cadence": 96.166664,
-          "zone": 7,
-          "w_bal_start": 11285,
-          "w_bal_end": 10273,
-          "training_load": 0.2560669
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 254,
-          "moving_secs": 254,
-          "start_secs": 2037,
-          "end_secs": 2291,
-          "avg_power": 132,
-          "max_power": 302,
-          "avg_hr": 146,
-          "max_hr": 153,
-          "min_hr": 138,
-          "avg_cadence": 94.814964,
-          "zone": 3,
-          "w_bal_start": 10230,
-          "w_bal_end": 10776,
-          "training_load": 5.1329775
-        },
-        {
-          "type": "WORK",
-          "label": "13s@281w98rpm",
-          "duration_secs": 15,
-          "moving_secs": 15,
-          "start_secs": 2291,
-          "end_secs": 2306,
-          "avg_power": 290,
-          "max_power": 358,
-          "avg_hr": 147,
-          "max_hr": 148,
-          "min_hr": 147,
-          "avg_cadence": 96.6,
-          "zone": 7,
-          "w_bal_start": 10714,
-          "w_bal_end": 8965,
-          "training_load": 0.46195212
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 381,
-          "moving_secs": 381,
-          "start_secs": 2306,
-          "end_secs": 2687,
-          "avg_power": 109,
-          "max_power": 326,
-          "avg_hr": 142,
-          "max_hr": 163,
-          "min_hr": 128,
-          "avg_cadence": 90.94226,
-          "zone": 2,
-          "w_bal_start": 8809,
-          "w_bal_end": 12683,
-          "training_load": 7.075453
-        },
-        {
-          "type": "WORK",
-          "label": "98s@158w93rpm",
-          "duration_secs": 98,
-          "moving_secs": 98,
-          "start_secs": 2687,
-          "end_secs": 2785,
-          "avg_power": 158,
-          "max_power": 203,
-          "avg_hr": 144,
-          "max_hr": 151,
-          "min_hr": 132,
-          "avg_cadence": 92.92857,
-          "zone": 4,
-          "w_bal_start": 12684,
-          "w_bal_end": 12475,
-          "training_load": 2.2630239
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 587,
-          "moving_secs": 587,
-          "start_secs": 2785,
-          "end_secs": 3372,
-          "avg_power": 94,
-          "max_power": 266,
-          "avg_hr": 144,
-          "max_hr": 166,
-          "min_hr": 134,
-          "avg_cadence": 66.574776,
-          "zone": 2,
-          "w_bal_start": 12462,
-          "w_bal_end": 13468,
-          "training_load": 9.010104
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
-        "thirds": [
-          [
-            0,
-            1123,
-            120.6,
-            135.4,
-            128.9,
-            86.9,
-            100.0,
-            100.0,
-            100.0,
-            2.32
-          ],
-          [
-            1123,
-            2247,
-            129.9,
-            146.0,
-            144.3,
-            96.1,
-            100.0,
-            100.0,
-            100.0,
-            0.0
-          ],
-          [
-            2247,
-            3371,
-            109.7,
-            119.8,
-            143.7,
-            79.3,
-            97.15,
-            91.28,
-            97.15,
-            8.33
-          ]
-        ],
-        "efforts": [
-          [
-            565,
-            617,
-            184,
-            141,
-            92.32692
-          ],
-          [
-            793,
-            970,
-            132,
-            136,
-            97.231636
-          ],
-          [
-            1672,
-            1684,
-            291,
-            150,
-            102.25
-          ],
-          [
-            1942,
-            1959,
-            257,
-            143,
-            112.35294
-          ],
-          [
-            2025,
-            2037,
-            261,
-            151,
-            96.166664
-          ],
-          [
-            2291,
-            2306,
-            290,
-            147,
-            96.6
-          ],
-          [
-            2687,
-            2785,
-            158,
-            144,
-            92.92857
-          ]
-        ],
-        "issues": [
-          "efforts_from_interval_cache"
-        ],
-        "cache": {
-          "activity_key": "9604f218abcfea6875d385a2fd289a25f4a85b081e6b9b5d478afdbe991b3e21",
-          "event_key": null,
-          "plan_key": null,
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-10T03:12:26.808319+00:00",
-          "next_refresh_at": "2026-12-11T03:12:26.808319+00:00"
-        }
-      }
-    },
-    {
       "activity_id": "i219905537",
       "date": "2026-12-08",
       "start_datetime": "2026-12-08T06:28:07",
@@ -3022,6 +2559,384 @@
           "next_refresh_at": "2026-12-11T03:12:26.808319+00:00"
         }
       }
+    },
+    {
+      "activity_id": "i221094566",
+      "date": "2026-12-10",
+      "start_datetime": "2026-12-10T20:43:07",
+      "type": "VirtualRide",
+      "name": "Zwift - Croissant in France",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1591,
+          "moving_secs": 1591,
+          "start_secs": 0,
+          "end_secs": 1591,
+          "avg_power": 108,
+          "max_power": 264,
+          "avg_hr": 135,
+          "max_hr": 158,
+          "min_hr": 110,
+          "avg_cadence": 96.14959,
+          "zone": 2,
+          "w_bal_start": 13600,
+          "w_bal_end": 12625,
+          "training_load": 20.223928
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            530,
+            115.0,
+            60.9,
+            136.1,
+            98.0,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            530,
+            1060,
+            99.1,
+            52.5,
+            133.1,
+            95.1,
+            100.0,
+            100.0,
+            100.0,
+            1.32
+          ],
+          [
+            1060,
+            1590,
+            110.6,
+            58.6,
+            138.1,
+            95.5,
+            100.0,
+            100.0,
+            100.0,
+            2.83
+          ]
+        ],
+        "cache": {
+          "activity_key": "751f55dc2f50c06e34fbd9e823741c1bdb36afe8187c4e5277ec36bad1e30295",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-11T02:19:00.329544+00:00",
+          "next_refresh_at": "2026-12-12T02:19:00.329544+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i221089897",
+      "date": "2026-12-10",
+      "start_datetime": "2026-12-10T20:24:57",
+      "type": "VirtualRide",
+      "name": "Zwift - The Epiloch in Scotland",
+      "interval_summary": [
+        "1x 23s 271w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 155,
+          "moving_secs": 155,
+          "start_secs": 0,
+          "end_secs": 155,
+          "avg_power": 108,
+          "max_power": 220,
+          "avg_hr": 121,
+          "max_hr": 130,
+          "min_hr": 106,
+          "avg_cadence": 97.47742,
+          "zone": 2,
+          "w_bal_start": 13600,
+          "w_bal_end": 13550,
+          "training_load": 1.55
+        },
+        {
+          "type": "WORK",
+          "label": "23s@271w92rpm",
+          "duration_secs": 23,
+          "moving_secs": 23,
+          "start_secs": 155,
+          "end_secs": 178,
+          "avg_power": 271,
+          "max_power": 342,
+          "avg_hr": 134,
+          "max_hr": 144,
+          "min_hr": 127,
+          "avg_cadence": 92.434784,
+          "zone": 7,
+          "w_bal_start": 13500,
+          "w_bal_end": 11214,
+          "training_load": 0.78967994
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 871,
+          "moving_secs": 871,
+          "start_secs": 178,
+          "end_secs": 1049,
+          "avg_power": 118,
+          "max_power": 297,
+          "avg_hr": 139,
+          "max_hr": 151,
+          "min_hr": 124,
+          "avg_cadence": 93.40758,
+          "zone": 2,
+          "w_bal_start": 11107,
+          "w_bal_end": 13177,
+          "training_load": 15.658874
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            349,
+            132.1,
+            46.1,
+            132.6,
+            95.8,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            349,
+            698,
+            118.5,
+            41.4,
+            137.2,
+            96.0,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            698,
+            1048,
+            109.6,
+            38.4,
+            140.3,
+            90.4,
+            100.0,
+            100.0,
+            100.0,
+            7.14
+          ]
+        ],
+        "efforts": [
+          [
+            155,
+            178,
+            271,
+            134,
+            92.434784
+          ]
+        ],
+        "issues": [
+          "efforts_from_interval_cache"
+        ],
+        "cache": {
+          "activity_key": "ad26385d323c3bbeb914611603925010659f4e5c5195727475b052a45f33e632",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-11T02:19:00.329544+00:00",
+          "next_refresh_at": "2026-12-12T02:19:00.329544+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i221087331",
+      "date": "2026-12-10",
+      "start_datetime": "2026-12-10T20:05:37",
+      "type": "VirtualRide",
+      "name": "Zwift - Grand Central Circuit in New York",
+      "interval_summary": [
+        "1x 1m44s 155w",
+        "1x 36s 282w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 325,
+          "moving_secs": 325,
+          "start_secs": 0,
+          "end_secs": 325,
+          "avg_power": 131,
+          "max_power": 313,
+          "avg_hr": 122,
+          "max_hr": 142,
+          "min_hr": 83,
+          "avg_cadence": 89.04923,
+          "zone": 3,
+          "w_bal_start": 13600,
+          "w_bal_end": 10712,
+          "training_load": 7.897275
+        },
+        {
+          "type": "WORK",
+          "label": "104s@155w90rpm",
+          "duration_secs": 104,
+          "moving_secs": 104,
+          "start_secs": 325,
+          "end_secs": 429,
+          "avg_power": 155,
+          "max_power": 185,
+          "avg_hr": 132,
+          "max_hr": 141,
+          "min_hr": 121,
+          "avg_cadence": 89.79808,
+          "zone": 4,
+          "w_bal_start": 10719,
+          "w_bal_end": 10959,
+          "training_load": 2.2192464
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 155,
+          "moving_secs": 155,
+          "start_secs": 429,
+          "end_secs": 584,
+          "avg_power": 126,
+          "max_power": 233,
+          "avg_hr": 136,
+          "max_hr": 148,
+          "min_hr": 125,
+          "avg_cadence": 93.52258,
+          "zone": 2,
+          "w_bal_start": 10960,
+          "w_bal_end": 10911,
+          "training_load": 3.4875
+        },
+        {
+          "type": "WORK",
+          "label": "36s@282w96rpm",
+          "duration_secs": 36,
+          "moving_secs": 36,
+          "start_secs": 584,
+          "end_secs": 620,
+          "avg_power": 282,
+          "max_power": 328,
+          "avg_hr": 145,
+          "max_hr": 160,
+          "min_hr": 132,
+          "avg_cadence": 96.30556,
+          "zone": 7,
+          "w_bal_start": 10860,
+          "w_bal_end": 6865,
+          "training_load": 2.026436
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 496,
+          "moving_secs": 496,
+          "start_secs": 620,
+          "end_secs": 1116,
+          "avg_power": 103,
+          "max_power": 213,
+          "avg_hr": 133,
+          "max_hr": 163,
+          "min_hr": 120,
+          "avg_cadence": 95.245964,
+          "zone": 2,
+          "w_bal_start": 6822,
+          "w_bal_end": 12842,
+          "training_load": 8.306713
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            371,
+            133.9,
+            49.7,
+            123.5,
+            89.0,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            371,
+            743,
+            134.7,
+            50.1,
+            139.9,
+            96.1,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            743,
+            1115,
+            109.2,
+            40.6,
+            129.6,
+            93.4,
+            100.0,
+            100.0,
+            100.0,
+            3.23
+          ]
+        ],
+        "efforts": [
+          [
+            325,
+            429,
+            155,
+            132,
+            89.79808
+          ],
+          [
+            584,
+            620,
+            282,
+            145,
+            96.30556
+          ]
+        ],
+        "issues": [
+          "efforts_from_interval_cache"
+        ],
+        "cache": {
+          "activity_key": "24c29914c7ad4347b95e09a90cc15228bfc450f7101c48803add2e1a0b788d64",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-11T02:19:00.329544+00:00",
+          "next_refresh_at": "2026-12-12T02:19:00.329544+00:00"
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -3169,42 +3084,6 @@
         "reason": "retry_expired"
       }
     },
-    "i215139579": {
-      "date": "2026-11-26",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-07T16:25:11.141664",
-        "last_attempt": "2026-12-07T16:25:11.141664",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-26T22:13:04.454+00:00"
-      },
-      "streams": {
-        "attempts": 1,
-        "first_seen": "2026-12-07T16:25:11.141664",
-        "last_attempt": "2026-12-07T16:25:11.141664",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
-    "i215133635": {
-      "date": "2026-11-26",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-07T16:25:11.141664",
-        "last_attempt": "2026-12-07T16:25:11.141664",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-26T21:45:59.405+00:00"
-      },
-      "streams": {
-        "attempts": 1,
-        "first_seen": "2026-12-07T16:25:11.141664",
-        "last_attempt": "2026-12-07T16:25:11.141664",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i219905537": {
       "date": "2026-12-08",
       "intervals": {
@@ -3216,12 +3095,12 @@
         "source_icu_sync_date": "2026-12-08T12:31:17.460+00:00"
       },
       "streams": {
-        "attempts": 7,
+        "attempts": 8,
         "first_seen": "2026-12-08T12:41:22.224601",
-        "last_attempt": "2026-12-10T22:18:49.378426",
+        "last_attempt": "2026-12-11T02:18:55.142044",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-10T22:48:49.378426"
+        "next_retry_at": "2026-12-11T02:48:55.142044"
       }
     },
     "i220649862": {
@@ -3235,12 +3114,12 @@
         "source_icu_sync_date": "2026-12-10T01:49:24.613+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-10T03:12:22.901565",
-        "last_attempt": "2026-12-10T22:18:49.378426",
+        "last_attempt": "2026-12-11T02:18:55.142044",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-10T22:23:49.378426"
+        "next_retry_at": "2026-12-11T02:23:55.142044"
       }
     },
     "i220647336": {
@@ -3254,12 +3133,12 @@
         "source_icu_sync_date": "2026-12-10T01:23:33.133+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-10T03:12:22.901565",
-        "last_attempt": "2026-12-10T22:18:49.378426",
+        "last_attempt": "2026-12-11T02:18:55.142044",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-10T22:23:49.378426"
+        "next_retry_at": "2026-12-11T02:23:55.142044"
       }
     },
     "i220644954": {
@@ -3273,12 +3152,69 @@
         "source_icu_sync_date": "2026-12-10T01:10:19.712+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-10T03:12:22.901565",
-        "last_attempt": "2026-12-10T22:18:49.378426",
+        "last_attempt": "2026-12-11T02:18:55.142044",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-10T22:23:49.378426"
+        "next_retry_at": "2026-12-11T02:23:55.142044"
+      }
+    },
+    "i221094566": {
+      "date": "2026-12-10",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-11T02:18:55.142044",
+        "last_attempt": "2026-12-11T02:18:55.142044",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-11T02:09:40.810+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-11T02:18:55.142044",
+        "last_attempt": "2026-12-11T02:18:55.142044",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-11T02:23:55.142044"
+      }
+    },
+    "i221089897": {
+      "date": "2026-12-10",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-11T02:18:55.142044",
+        "last_attempt": "2026-12-11T02:18:55.142044",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-11T01:42:51.302+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-11T02:18:55.142044",
+        "last_attempt": "2026-12-11T02:18:55.142044",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-11T02:23:55.142044"
+      }
+    },
+    "i221087331": {
+      "date": "2026-12-10",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-11T02:18:55.142044",
+        "last_attempt": "2026-12-11T02:18:55.142044",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-11T01:24:15.017+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-11T02:18:55.142044",
+        "last_attempt": "2026-12-11T02:18:55.142044",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-11T02:23:55.142044"
       }
     }
   }
