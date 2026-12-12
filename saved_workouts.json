@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:04:38.740356+00:00",
+  "generated_at": "2026-12-12T16:36:59.759995+00:00",
   "schema_version": 1,
   "version": "3.175",
   "script_hash": "87c3771fe680",
@@ -8,7 +8,7 @@
   "refresh": {
     "status": "ok",
     "consistency": "consistent",
-    "last_success_at": "2026-12-12T02:04:38.740356+00:00",
+    "last_success_at": "2026-12-12T16:36:59.759995+00:00",
     "last_content_change_at": "2026-12-07T16:25:07.103025+00:00",
     "refresh_interval_secs": 21600
   },
@@ -34,9 +34,9 @@
   ],
   "workouts": [],
   "fetch_state": {
-    "last_attempt_at": "2026-12-12T02:04:38.740356+00:00",
+    "last_attempt_at": "2026-12-12T16:36:59.759995+00:00",
     "consecutive_failures": 0,
-    "next_attempt_after": "2026-12-12T08:04:38.740356+00:00",
+    "next_attempt_after": "2026-12-12T22:36:59.759995+00:00",
     "last_error": null,
     "content_digest": "sha256:b5a44ca0d8524b0a32c8319f53f6064489a717e52cb6a1d59e7180640e2f98b8",
     "endpoint_mismatch_count": 0,
