@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:47:46.962711",
+  "generated_at": "2026-12-22T01:16:14.913537",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -7,85 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i219443365",
-      "date": "2026-12-07",
-      "start_datetime": "2026-12-07T06:26:51",
-      "type": "VirtualRide",
-      "name": "Zwift - Tempus Fugit in Watopia",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2718,
-          "moving_secs": 2718,
-          "start_secs": 0,
-          "end_secs": 2718,
-          "avg_power": 108,
-          "max_power": 269,
-          "avg_hr": 129,
-          "max_hr": 146,
-          "min_hr": 85,
-          "avg_cadence": 96.635025,
-          "zone": 2,
-          "w_bal_start": 13600,
-          "w_bal_end": 13563,
-          "training_load": 32.770657
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
-        "thirds": [
-          [
-            0,
-            905,
-            102.2,
-            92.5,
-            120.5,
-            91.9,
-            100.0,
-            100.0,
-            100.0,
-            0.0
-          ],
-          [
-            905,
-            1811,
-            113.4,
-            102.7,
-            132.3,
-            98.0,
-            100.0,
-            100.0,
-            100.0,
-            0.0
-          ],
-          [
-            1811,
-            2717,
-            108.9,
-            98.6,
-            136.0,
-            100.1,
-            100.0,
-            100.0,
-            100.0,
-            0.88
-          ]
-        ],
-        "cache": {
-          "activity_key": "b54a2820441ea2e7a788db36994b33adb6a6bd81c4c7f90770c3a08f5afcc09a",
-          "event_key": null,
-          "plan_key": null,
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-21T01:56:48.180777+00:00",
-          "next_refresh_at": "2026-12-22T01:56:48.180777+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i219905537",
       "date": "2026-12-08",
@@ -2665,8 +2586,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-20T22:42:36.407928+00:00",
-          "next_refresh_at": "2026-12-21T22:42:36.407928+00:00"
+          "sampled_at": "2026-12-22T01:16:16.583552+00:00",
+          "next_refresh_at": "2026-12-23T01:16:16.583552+00:00"
         }
       }
     },
@@ -2935,8 +2856,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-20T22:42:36.407928+00:00",
-          "next_refresh_at": "2026-12-21T22:42:36.407928+00:00"
+          "sampled_at": "2026-12-22T01:16:16.583552+00:00",
+          "next_refresh_at": "2026-12-23T01:16:16.583552+00:00"
         }
       }
     },
@@ -3281,8 +3202,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-20T19:30:44.954239+00:00",
-          "next_refresh_at": "2026-12-21T19:30:44.954239+00:00"
+          "sampled_at": "2026-12-22T01:16:16.583552+00:00",
+          "next_refresh_at": "2026-12-23T01:16:16.583552+00:00"
         }
       }
     },
@@ -3538,24 +3459,6 @@
     }
   ],
   "fetch_state": {
-    "i219443365": {
-      "date": "2026-12-07",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-07T16:25:11.141664",
-        "last_attempt": "2026-12-07T16:25:11.141664",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-12-07T12:12:12.196+00:00"
-      },
-      "streams": {
-        "attempts": 10,
-        "first_seen": "2026-12-07T16:25:11.141664",
-        "last_attempt": "2026-12-10T22:18:49.378426",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i219905537": {
       "date": "2026-12-08",
       "intervals": {
@@ -3891,12 +3794,12 @@
         "source_icu_sync_date": "2026-12-20T19:23:06.870+00:00"
       },
       "streams": {
-        "attempts": 5,
+        "attempts": 6,
         "first_seen": "2026-12-20T19:30:43.265417",
-        "last_attempt": "2026-12-21T18:47:46.962711",
+        "last_attempt": "2026-12-22T01:16:14.913537",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-21T18:52:46.962711"
+        "next_retry_at": "2026-12-22T01:21:14.913537"
       }
     },
     "i225634202": {
@@ -3910,12 +3813,12 @@
         "source_icu_sync_date": "2026-12-21T01:19:20.410+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-21T01:56:46.278471",
-        "last_attempt": "2026-12-21T18:47:46.962711",
+        "last_attempt": "2026-12-22T01:16:14.913537",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-21T18:52:46.962711"
+        "next_retry_at": "2026-12-22T01:21:14.913537"
       }
     },
     "i225638734": {
@@ -3929,12 +3832,12 @@
         "source_icu_sync_date": "2026-12-21T01:59:50.146+00:00"
       },
       "streams": {
-        "attempts": 2,
+        "attempts": 3,
         "first_seen": "2026-12-21T08:41:37.517581",
-        "last_attempt": "2026-12-21T18:47:46.962711",
+        "last_attempt": "2026-12-22T01:16:14.913537",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-21T18:52:46.962711"
+        "next_retry_at": "2026-12-22T01:21:14.913537"
       }
     }
   }
