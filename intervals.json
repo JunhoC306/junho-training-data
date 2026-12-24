@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:36:23.618172",
+  "generated_at": "2026-12-24T15:54:00.188453",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -949,8 +949,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-23T08:36:32.581928+00:00",
-          "next_refresh_at": "2026-12-24T08:36:32.581928+00:00"
+          "sampled_at": "2026-12-24T15:54:00.210692+00:00",
+          "next_refresh_at": "2026-12-25T15:54:00.210692+00:00"
         }
       }
     },
@@ -1282,8 +1282,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-23T08:36:32.581928+00:00",
-          "next_refresh_at": "2026-12-24T08:36:32.581928+00:00"
+          "sampled_at": "2026-12-24T15:54:00.210692+00:00",
+          "next_refresh_at": "2026-12-25T15:54:00.210692+00:00"
         }
       }
     },
@@ -1410,8 +1410,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-23T08:36:32.581928+00:00",
-          "next_refresh_at": "2026-12-24T08:36:32.581928+00:00"
+          "sampled_at": "2026-12-24T15:54:00.210692+00:00",
+          "next_refresh_at": "2026-12-25T15:54:00.210692+00:00"
         }
       }
     },
@@ -1489,8 +1489,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-23T08:36:32.581928+00:00",
-          "next_refresh_at": "2026-12-24T08:36:32.581928+00:00"
+          "sampled_at": "2026-12-24T15:54:00.210692+00:00",
+          "next_refresh_at": "2026-12-25T15:54:00.210692+00:00"
         }
       }
     },
@@ -1568,8 +1568,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-23T08:36:32.581928+00:00",
-          "next_refresh_at": "2026-12-24T08:36:32.581928+00:00"
+          "sampled_at": "2026-12-24T15:54:00.210692+00:00",
+          "next_refresh_at": "2026-12-25T15:54:00.210692+00:00"
         }
       }
     },
@@ -1668,8 +1668,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-23T08:36:32.581928+00:00",
-          "next_refresh_at": "2026-12-24T08:36:32.581928+00:00"
+          "sampled_at": "2026-12-24T15:54:00.210692+00:00",
+          "next_refresh_at": "2026-12-25T15:54:00.210692+00:00"
         }
       }
     },
@@ -2620,8 +2620,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-23T08:36:32.581928+00:00",
-          "next_refresh_at": "2026-12-24T08:36:32.581928+00:00"
+          "sampled_at": "2026-12-24T15:54:00.210692+00:00",
+          "next_refresh_at": "2026-12-25T15:54:00.210692+00:00"
         }
       }
     },
