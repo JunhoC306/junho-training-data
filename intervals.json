@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:23:31.364024",
+  "generated_at": "2026-12-30T01:53:32.122333",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -2291,6 +2291,85 @@
           "next_refresh_at": "2026-12-30T02:16:39.586226+00:00"
         }
       }
+    },
+    {
+      "activity_id": "i229695922",
+      "date": "2026-12-29",
+      "start_datetime": "2026-12-29T19:49:24",
+      "type": "VirtualRide",
+      "name": "Zwift - Watopia's Waistband in Watopia",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3757,
+          "moving_secs": 3757,
+          "start_secs": 0,
+          "end_secs": 3757,
+          "avg_power": 108,
+          "max_power": 300,
+          "avg_hr": 140,
+          "max_hr": 164,
+          "min_hr": 83,
+          "avg_cadence": 98.514946,
+          "zone": 2,
+          "w_bal_start": 13600,
+          "w_bal_end": 13560,
+          "training_load": 47.98324
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            1252,
+            94.4,
+            114.0,
+            123.8,
+            93.3,
+            96.49,
+            96.49,
+            96.49,
+            2.07
+          ],
+          [
+            1252,
+            2504,
+            114.1,
+            142.8,
+            144.4,
+            101.0,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            2504,
+            3756,
+            115.9,
+            145.2,
+            152.4,
+            101.1,
+            100.0,
+            100.0,
+            100.0,
+            0.64
+          ]
+        ],
+        "cache": {
+          "activity_key": "9f22a0a50a1e9fa9558a89cdeb1c1b756ef0d56841d99b446bde2924769f9b29",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-30T01:53:33.173788+00:00",
+          "next_refresh_at": "2026-12-31T01:53:33.173788+00:00"
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -2456,6 +2535,25 @@
         "status": "pending",
         "reason": "no_data",
         "next_retry_at": "2026-12-30T04:23:28.679655"
+      }
+    },
+    "i229695922": {
+      "date": "2026-12-29",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-30T01:53:32.122333",
+        "last_attempt": "2026-12-30T01:53:32.122333",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-30T01:52:04.779+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-30T01:53:32.122333",
+        "last_attempt": "2026-12-30T01:53:32.122333",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-30T01:58:32.122333"
       }
     }
   }
