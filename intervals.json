@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:53:26.078126",
+  "generated_at": "2026-12-30T00:23:31.110930",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -7,85 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i223030135",
-      "date": "2026-12-15",
-      "start_datetime": "2026-12-15T06:34:28",
-      "type": "VirtualRide",
-      "name": "Zwift - Lady Liberty in New York",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2022,
-          "moving_secs": 2022,
-          "start_secs": 0,
-          "end_secs": 2022,
-          "avg_power": 105,
-          "max_power": 273,
-          "avg_hr": 132,
-          "max_hr": 164,
-          "min_hr": 82,
-          "avg_cadence": 93.1909,
-          "zone": 2,
-          "w_bal_start": 13600,
-          "w_bal_end": 13531,
-          "training_load": 32.844868
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
-        "thirds": [
-          [
-            0,
-            673,
-            117.9,
-            79.3,
-            125.3,
-            84.7,
-            100.0,
-            100.0,
-            100.0,
-            0.0
-          ],
-          [
-            673,
-            1347,
-            108.3,
-            73.0,
-            137.5,
-            96.8,
-            100.0,
-            100.0,
-            100.0,
-            0.0
-          ],
-          [
-            1347,
-            2021,
-            89.4,
-            60.2,
-            133.6,
-            98.2,
-            100.0,
-            100.0,
-            100.0,
-            1.04
-          ]
-        ],
-        "cache": {
-          "activity_key": "f03bd655eeb5edf4d1a7e34c1db6d429e6c3498acb34a24ba4139c3e41c1a101",
-          "event_key": null,
-          "plan_key": null,
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-29T02:16:39.586226+00:00",
-          "next_refresh_at": "2026-12-30T02:16:39.586226+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i223982158",
       "date": "2026-12-17",
@@ -2373,24 +2294,6 @@
     }
   ],
   "fetch_state": {
-    "i223030135": {
-      "date": "2026-12-15",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-15T12:30:39.469783",
-        "last_attempt": "2026-12-15T12:30:39.469783",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-12-15T12:08:15.522+00:00"
-      },
-      "streams": {
-        "attempts": 13,
-        "first_seen": "2026-12-15T12:30:39.469783",
-        "last_attempt": "2026-12-18T12:24:20.619349",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i223982158": {
       "date": "2026-12-17",
       "intervals": {
