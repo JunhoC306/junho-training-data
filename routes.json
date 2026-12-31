@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T02:23:29.860157+00:00",
-  "sync_version": "3.175",
-  "script_hash": "87c3771fe680",
+  "generated_at": "2026-12-31T02:53:28.135613+00:00",
+  "sync_version": "3.178",
+  "script_hash": "35ddceaefb39",
   "events": [],
   "route_weather_cache": {
     "points": {},
