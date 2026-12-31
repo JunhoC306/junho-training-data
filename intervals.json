@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:53:42.630541",
+  "generated_at": "2026-12-31T19:23:20.244283",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.178",
@@ -2720,6 +2720,287 @@
           "next_refresh_at": "2027-01-01T02:53:45.363132+00:00"
         }
       }
+    },
+    {
+      "activity_id": "i230562851",
+      "date": "2026-12-31",
+      "start_datetime": "2026-12-31T13:08:39",
+      "type": "Run",
+      "name": "Afternoon Run",
+      "interval_summary": [
+        "10x 6m8s 147bpm",
+        "1x 23s 148bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 384,
+          "moving_secs": 384,
+          "start_secs": 0,
+          "end_secs": 384,
+          "avg_hr": 133,
+          "max_hr": 147,
+          "min_hr": 93,
+          "avg_cadence": 87.66755,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 363,
+          "moving_secs": 363,
+          "start_secs": 384,
+          "end_secs": 747,
+          "avg_hr": 141,
+          "max_hr": 148,
+          "min_hr": 128,
+          "avg_cadence": 94.51515,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 351,
+          "moving_secs": 351,
+          "start_secs": 747,
+          "end_secs": 1098,
+          "avg_hr": 146,
+          "max_hr": 152,
+          "min_hr": 139,
+          "avg_cadence": 93.985756,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 354,
+          "moving_secs": 354,
+          "start_secs": 1098,
+          "end_secs": 1452,
+          "avg_hr": 149,
+          "max_hr": 160,
+          "min_hr": 143,
+          "avg_cadence": 92.742935,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 359,
+          "moving_secs": 359,
+          "start_secs": 1452,
+          "end_secs": 1811,
+          "avg_hr": 147,
+          "max_hr": 153,
+          "min_hr": 142,
+          "avg_cadence": 92.96379,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 408,
+          "moving_secs": 376,
+          "start_secs": 1811,
+          "end_secs": 2219,
+          "avg_hr": 146,
+          "max_hr": 158,
+          "min_hr": 128,
+          "avg_cadence": 90.97607,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 358,
+          "moving_secs": 358,
+          "start_secs": 2219,
+          "end_secs": 2577,
+          "avg_hr": 148,
+          "max_hr": 152,
+          "min_hr": 144,
+          "avg_cadence": 92.385475,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 342,
+          "moving_secs": 342,
+          "start_secs": 2577,
+          "end_secs": 2919,
+          "avg_hr": 154,
+          "max_hr": 159,
+          "min_hr": 148,
+          "avg_cadence": 94.48538,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 385,
+          "moving_secs": 385,
+          "start_secs": 2919,
+          "end_secs": 3304,
+          "avg_hr": 157,
+          "max_hr": 165,
+          "min_hr": 149,
+          "avg_cadence": 91.792206,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "368s@147bpm92rpm",
+          "duration_secs": 373,
+          "moving_secs": 373,
+          "start_secs": 3304,
+          "end_secs": 3677,
+          "avg_hr": 151,
+          "max_hr": 155,
+          "min_hr": 147,
+          "avg_cadence": 91.31099,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "23s@148bpm90rpm",
+          "duration_secs": 23,
+          "moving_secs": 23,
+          "start_secs": 3677,
+          "end_secs": 3700,
+          "avg_hr": 148,
+          "max_hr": 151,
+          "min_hr": 147,
+          "avg_cadence": 90.434784,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "moving_secs": 1,
+          "start_secs": 3700,
+          "end_secs": 3701,
+          "avg_hr": 147,
+          "max_hr": 147,
+          "min_hr": 147,
+          "zone": 2
+        }
+      ],
+      "zone_basis": "hr",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            1233,
+            192.2,
+            237.0,
+            141.1,
+            92.1,
+            100.0,
+            100.0,
+            99.59,
+            2.43
+          ],
+          [
+            1233,
+            2466,
+            202.1,
+            242.9,
+            148.0,
+            92.1,
+            97.49,
+            97.49,
+            97.4,
+            0.75
+          ],
+          [
+            2466,
+            3700,
+            207.3,
+            255.8,
+            153.8,
+            92.5,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ]
+        ],
+        "efforts": [
+          [
+            0,
+            384,
+            null,
+            133,
+            87.66755
+          ],
+          [
+            384,
+            747,
+            null,
+            141,
+            94.51515
+          ],
+          [
+            747,
+            1098,
+            null,
+            146,
+            93.985756
+          ],
+          [
+            1098,
+            1452,
+            null,
+            149,
+            92.742935
+          ],
+          [
+            1452,
+            1811,
+            null,
+            147,
+            92.96379
+          ],
+          [
+            1811,
+            2219,
+            null,
+            146,
+            90.97607
+          ],
+          [
+            2219,
+            2577,
+            null,
+            148,
+            92.385475
+          ],
+          [
+            2577,
+            2919,
+            null,
+            154,
+            94.48538
+          ]
+        ],
+        "omitted_efforts": 3,
+        "issues": [
+          "efforts_from_interval_cache"
+        ],
+        "cache": {
+          "activity_key": "527e776213d706555f2fbeaa96379c0f6d594e7e897c807d8c911015f0410eac",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-31T19:23:21.266039+00:00",
+          "next_refresh_at": "2027-01-01T19:23:21.266039+00:00"
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -2940,6 +3221,25 @@
         "last_attempt": "2026-12-31T02:53:32.320611",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i230562851": {
+      "date": "2026-12-31",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-31T19:23:20.244283",
+        "last_attempt": "2026-12-31T19:23:20.244283",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-31T19:11:28.534+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-31T19:23:20.244283",
+        "last_attempt": "2026-12-31T19:23:20.244283",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-31T19:28:20.244283"
       }
     }
   }
