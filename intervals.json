@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:53:18.924169",
+  "generated_at": "2027-01-01T10:23:25.098806",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.178",
@@ -2959,12 +2959,12 @@
         "source_icu_sync_date": "2026-12-31T19:11:28.534+00:00"
       },
       "streams": {
-        "attempts": 13,
+        "attempts": 14,
         "first_seen": "2026-12-31T19:23:20.244283",
-        "last_attempt": "2027-01-01T04:23:22.454685",
+        "last_attempt": "2027-01-01T10:23:25.098806",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2027-01-01T10:23:22.454685"
+        "next_retry_at": "2027-01-01T16:23:25.098806"
       }
     }
   }
